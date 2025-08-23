@@ -1,0 +1,18 @@
+.container{
+    background-color: #FFFAC2;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    padding:0 2rem 2rem ;
+
+    .container-title{
+    text-align: left;
+    color: #000000;
+    font-size: 2rem;
+    font-weight: bold;
+    }
+
+    .button-container{
+        padding-top: 24px;
+    }
+}

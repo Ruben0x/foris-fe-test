@@ -1,0 +1,48 @@
+.character-card{
+    width: 212px;
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    overflow: hidden;
+    
+    &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  }
+
+    img {
+    margin-top: 1rem;
+    width: 180px;
+    height: 180px;
+    border-radius: 8px;
+    object-fit: cover;
+    }
+
+  .character-title,
+  p {
+    align-self: flex-start;
+    text-align: left;
+    width: 100%;
+    padding-left: 1rem;
+  }
+
+  .character-title {
+    font-size: 1rem;
+    margin: 0.5rem 0 0 0;
+    color: #233a59;
+    font-weight: 600;
+  }
+
+  p {
+    margin: 0.25rem 0 0 0;
+    color: #000000;
+    font-size: 0.9rem;
+  }
+
+}

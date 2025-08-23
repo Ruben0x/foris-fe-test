@@ -1,0 +1,117 @@
+.login-form-container {
+  background-color: #FFFAC2;
+  max-width: 612px;
+  width: 100%;
+  min-height: 658px;
+  border-radius: 14px;
+  margin: 0 auto;
+
+  .p-24 {
+    padding: 54px;
+
+    @media (max-width: 768px) {
+      padding: 32px;
+    }
+
+    @media (max-width: 480px) {
+      padding: 24px;
+    }
+  }
+
+  img {
+    width: 320px;
+
+    @media (max-width: 768px) {
+      width: 240px;
+    }
+
+    @media (max-width: 480px) {
+      width: 180px;
+    }
+  }
+
+  .login-form {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    gap: 32px;
+
+    @media (max-width: 768px) {
+      padding: 1.5rem;
+      gap: 24px;
+    }
+
+    @media (max-width: 480px) {
+      padding: 1rem;
+      gap: 16px;
+    }
+  }
+
+  .input-container {
+    display: flex;
+    flex-direction: column;
+    color: #313D49;
+    text-align: left;
+  }
+
+  .input-title {
+    font-size: 20px;
+    font-weight: 700;
+
+    @media (max-width: 768px) {
+      font-size: 18px;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 16px;
+    }
+  }
+
+  .input-form {
+    background-color: #FFFAC2;
+    padding: 17px 14px;
+    border-radius: 7px;
+    border: 2px #212C31 solid;
+    color: #212C31;
+
+    @media (max-width: 768px) {
+      padding: 14px 12px;
+    }
+
+    @media (max-width: 480px) {
+      padding: 12px 10px;
+    }
+  }
+
+  .form-forget-password {
+    color: #212C31;
+    font-size: 16px;
+
+    @media (max-width: 480px) {
+      font-size: 14px;
+    }
+  }
+
+  .container-login-button {
+    width: 100%;
+  }
+}
+
+.login-layout {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+
+  @media (max-width: 480px) {
+    padding: 1rem;
+  }
+}
+
+.error-message {
+  color: red;
+  font-size: 14px;
+
+  @media (max-width: 480px) {
+    font-size: 12px;
+  }
+}

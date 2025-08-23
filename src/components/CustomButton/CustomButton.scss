@@ -1,0 +1,57 @@
+.button-primary{
+    width: 240px;
+    height: 53px;
+    background-color: #A2F2F9;
+    color: #233A59;
+    border-radius: 8px;
+    border-width: 0px 0px 4px 4px;
+    border-style: solid;
+    border-color: #D8E054;
+    box-shadow: -1px 1px 4px 0px #00000033;
+    font-size: 24px;
+    font-weight: 600;
+
+    &:hover{
+        background-color: #49D5E1;
+        border-color: #E6EC59;
+    }
+
+    &:active {
+    background-color: #1A7A83;
+    border-color: #E6EC59;
+  }
+
+  &:disabled{
+    background-color: gray;
+  }
+
+}
+
+.button-secondary{
+    width: 240px;
+    height: 53px;
+    background-color: #D8E054;
+    color: #233A59;
+    border-radius: 8px;
+    border-width: 0px 0px 4px 4px;
+    border-style: solid;
+    border-color: #A2F2F9;
+    box-shadow: -1px 1px 4px 0px #00000033;
+    font-size: 24px;
+    font-weight: 600;
+
+    &:hover{
+        background-color: #B1B83B;
+        border-color: #A2F2F9;
+    }
+
+    &:active {
+    background-color: #73781C;
+    border-color: #A2F2F9;
+    color: #FFFFFF
+  }
+}
+
+.full-width {
+  width: 100% !important;
+}
