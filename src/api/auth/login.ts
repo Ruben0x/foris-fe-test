@@ -1,8 +1,10 @@
 import { AuthResponse, RefreshTokenResponse } from "../../types";
 
 export const login = async (username: string, password: string): Promise<AuthResponse> => {
+
     try {
-        const resp = await fetch(`${process.env.LOGIN_API_URL}/login`, {
+        const resp = await fetch(`${import.meta.env.VITE_LOGIN_API_URL}/login`, {
+            // const resp = await fetch(`${process.env.LOGIN_API_URL}/login`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
@@ -26,7 +28,7 @@ export const refreshToken = async (refreshToken: string): Promise<RefreshTokenRe
 
     try {
 
-        const resp = await fetch(`${process.env.LOGIN_API_URL}/refresh`, {
+        const resp = await fetch(`${import.meta.env.LOGIN_API_URL}/refresh`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({

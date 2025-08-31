@@ -16,7 +16,7 @@ function randomNumbers(count: number, min: number = 1, max: number = 826): strin
 
 export const getCharacters = async (): Promise<Character[]> => {
 
-    const response = await fetch(`${process.env.RICK_MORTY_API_URL}/character/${randomNumbers(6)}`);
+    const response = await fetch(`${import.meta.env.VITE_RICK_MORTY_API_URL}/character/${randomNumbers(6)}`);
     if (!response.ok) {
         throw new Error('Network response was not ok');
     }
