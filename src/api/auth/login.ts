@@ -28,7 +28,7 @@ export const refreshToken = async (refreshToken: string): Promise<RefreshTokenRe
 
     try {
 
-        const resp = await fetch(`${import.meta.env.LOGIN_API_URL}/refresh`, {
+        const resp = await fetch(`${import.meta.env.VITE_LOGIN_API_URL}/refresh`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
